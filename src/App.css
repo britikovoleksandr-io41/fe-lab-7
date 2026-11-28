@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Times New Roman", serif; color: #111; }
+.app { max-width: 1100px; margin: 0 auto; padding: 20px; }
+
+h2.task { font-family: Arial, Helvetica, sans-serif; border-bottom: 2px solid #ccc; padding-bottom: 6px; }
+
+.clickable { cursor: pointer; transition: background-color .2s, color .2s; }
+
+.photo-box { margin-top: 12px; min-height: 4px; }
+.photo { display: block; max-width: 100%; }
+
+.buttons { margin-top: 12px; }
+.buttons button { font-size: 16px; padding: 6px 14px; margin-right: 8px; cursor: pointer; }
+
+/* Галерея товарів */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.goods-card { border: 1px solid #ddd; border-radius: 8px; overflow: hidden; background: #fff; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+.goods-card img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.goods-card h3 { margin: 12px 14px 4px; font-size: 17px; }
+.goods-card .price { margin: 0 14px 14px; font-size: 18px; font-weight: bold; color: #0b6b3a; }
